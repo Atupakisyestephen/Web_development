@@ -1,0 +1,40 @@
+body{
+    margin: 0;
+    font-family: Arial;
+}
+
+.navbar{
+    background: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+}
+
+.navbar a{
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+.hero{
+    text-align: center;
+    padding: 100px 20px;
+    background: lightblue;
+}
+
+.hero button{
+    padding: 12px 25px;
+    border: none;
+    background: darkblue;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+footer{
+    position: relative;
+    text-align: center;
+    top: 130px;
+    
+}

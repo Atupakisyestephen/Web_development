@@ -1,0 +1,80 @@
+body {
+    background-color: lightgray;
+
+    /* background image */
+    /* background-image: url("pexels-milandrial-devine-2147599746-30675864.jpg");
+    background-size: cover;
+    background-repeat: no-repeat; */
+}
+
+.text{
+    color: purple;
+}
+
+#box{
+    width: 200px;
+    height: 200px;
+    /* background: red; */
+
+    /* RGBA */
+    background: rgba(0, 0,0,0.5);
+}
+
+/* Group Selector */
+/* h1,p,a{
+    font-family: arial;
+} */
+
+div p {
+    /* color names */
+    /* color: green; */
+
+    /* HEX Code */
+    color: #ff0000;
+
+
+}
+
+/* fonts */
+p{
+    font-family: arial, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+a{
+    text-decoration: none;
+}
+
+.css_box{
+    width: 300px;
+    padding: 20px;
+    border: 2px solid black;
+    margin: 30px;
+    position: static;
+}
+
+.position{
+    /* position: relative; */
+    /* position: absolute; */
+    position: fixed;
+    width: 300px;
+    background-color: aquamarine;
+    top: 20px;
+    right: 30px;
+    padding: 20px;
+}
+
+.display{
+    /* display: block; */
+    /* display: inline; */
+    /* display: inline-block; */
+    display: flex;
+    background-color: green;
+    /* width: 120px; */
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    gap: 20px;
+}
